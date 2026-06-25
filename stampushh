@@ -1,0 +1,1622 @@
+<!DOCTYPE html>
+<html lang="es" prefix="og: https://ogp.me/ns#">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+
+  <!-- ============================================================
+       SEO — META TAGS PRIMARIOS
+  ============================================================ -->
+  <title>STAMPUSH — Camisetas Personalizadas en Colombia | Estampa Tu Identidad</title>
+  <meta name="description" content="Diseña tu camiseta personalizada en Colombia. Elige color, talla y tu estampado único. Envíos express a todo el país en 48h. Pago seguro con Wompi o WhatsApp. ¡Haz tu pedido ya!" />
+  <meta name="keywords" content="camisetas personalizadas Colombia, estampados personalizados, camisetas con diseño, ropa personalizada, estampados streetwear, camisetas a medida, ropa urbana Colombia, personalizar camiseta" />
+  <meta name="robots" content="index, follow" />
+  <meta name="author" content="Stampush" />
+  <link rel="canonical" href="https://www.stampush.co/" />
+
+  <!-- ============================================================
+       SEO — OPEN GRAPH (Facebook / Instagram / WhatsApp preview)
+  ============================================================ -->
+  <meta property="og:type"        content="website" />
+  <meta property="og:url"         content="https://www.stampush.co/" />
+  <meta property="og:site_name"   content="Stampush" />
+  <meta property="og:locale"      content="es_CO" />
+  <meta property="og:title"       content="STAMPUSH — Camisetas Personalizadas en Colombia" />
+  <meta property="og:description" content="Diseña tu camiseta única. Elige color, talla y estampado. Envíos en 48h a toda Colombia. Pago seguro con Wompi." />
+  <meta property="og:image"       content="https://www.stampush.co/og-image.jpg" />
+  <meta property="og:image:width"  content="1200" />
+  <meta property="og:image:height" content="630" />
+
+  <!-- ============================================================
+       SEO — TWITTER / X CARD
+  ============================================================ -->
+  <meta name="twitter:card"        content="summary_large_image" />
+  <meta name="twitter:site"        content="@stampush" />
+  <meta name="twitter:title"       content="STAMPUSH — Camisetas Personalizadas Colombia" />
+  <meta name="twitter:description" content="Tu estilo, tu identidad. Diseña tu camiseta personalizada y recíbela en 48h." />
+  <meta name="twitter:image"       content="https://www.stampush.co/og-image.jpg" />
+
+  <!-- ============================================================
+       SEO — JSON-LD STRUCTURED DATA (Google Rich Results)
+  ============================================================ -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "name": "Stampush",
+        "url": "https://www.stampush.co",
+        "logo": "https://www.stampush.co/logo.png",
+        "description": "Tienda de camisetas personalizadas en Colombia con envíos a todo el país.",
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "telephone": "+573000000000",
+          "contactType": "customer service",
+          "availableLanguage": "Spanish",
+          "contactOption": "TollFree"
+        },
+        "address": {
+          "@type": "PostalAddress",
+          "addressCountry": "CO"
+        },
+        "sameAs": [
+          "https://www.instagram.com/stampush",
+          "https://www.tiktok.com/@stampushh"
+        ]
+      },
+      {
+        "@type": "Product",
+        "name": "Camiseta Personalizada Stampush",
+        "description": "Camiseta 100% algodón premium con estampado personalizado. Disponible en negro, blanco y amarillo. Tallas S, M, L, XL.",
+        "brand": { "@type": "Brand", "name": "Stampush" },
+        "offers": {
+          "@type": "Offer",
+          "url": "https://www.stampush.co/#simulador",
+          "priceCurrency": "COP",
+          "price": "65000",
+          "availability": "https://schema.org/InStock",
+          "itemCondition": "https://schema.org/NewCondition",
+          "seller": { "@type": "Organization", "name": "Stampush" }
+        },
+        "aggregateRating": {
+          "@type": "AggregateRating",
+          "ratingValue": "4.9",
+          "reviewCount": "124"
+        }
+      },
+      {
+        "@type": "WebSite",
+        "url": "https://www.stampush.co",
+        "name": "Stampush",
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": "https://www.stampush.co/buscar?q={search_term_string}",
+          "query-input": "required name=search_term_string"
+        }
+      }
+    ]
+  }
+  </script>
+
+  <!-- ============================================================
+       TIPOGRAFÍA — Monument Extended (logo/display) + Neue Haas Grotesk (cuerpo)
+       cdnfonts.com sirve estas fuentes gratis vía CDN
+  ============================================================ -->
+  <link rel="preconnect" href="https://fonts.cdnfonts.com" />
+  <link href="https://fonts.cdnfonts.com/css/monument-extended"                 rel="stylesheet" />
+  <link href="https://fonts.cdnfonts.com/css/neue-haas-grotesk-display-pro"     rel="stylesheet" />
+
+  <!-- Google Fonts backup -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS v3 CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            y: '#FFE600',
+            bk: '#0B0B0B',
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    /* ============================================================
+       VARIABLES
+    ============================================================ */
+    :root {
+      --y: #FFE600;
+      --bk: #0B0B0B;
+      --wh: #FFFFFF;
+      --gray: #888;
+      --dim: #1a1a1a;
+      --border: #202020;
+
+      /* Tipografía */
+      --font-display: 'Monument Extended', 'Bebas Neue', 'Arial Black', sans-serif;
+      --font-body:    'Neue Haas Grotesk Display Pro', 'Helvetica Neue', 'Inter', Arial, sans-serif;
+    }
+
+    /* ============================================================
+       RESET & BASE
+    ============================================================ */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; font-size: 16px; }
+    body {
+      background: var(--bk);
+      color: var(--wh);
+      font-family: var(--font-body);
+      overflow-x: hidden;
+      opacity: 0;
+      transition: opacity 0.6s ease;
+    }
+    body.loaded { opacity: 1; }
+    ::-webkit-scrollbar { width: 3px; }
+    ::-webkit-scrollbar-thumb { background: var(--y); border-radius: 2px; }
+    img { display: block; max-width: 100%; }
+
+    /* ============================================================
+       TIPOGRAFÍA
+    ============================================================ */
+    .f-display { font-family: var(--font-display); }
+    .f-body    { font-family: var(--font-body); }
+
+    /* Text stroke — letra calada */
+    .stroke-y  { -webkit-text-stroke: 2px var(--y);  color: transparent; }
+    .stroke-w  { -webkit-text-stroke: 2px var(--wh); color: transparent; }
+    .stroke-y-lg { -webkit-text-stroke: 3px var(--y); color: transparent; }
+
+    /* ============================================================
+       MARQUEE
+    ============================================================ */
+    @keyframes mq-fwd { to { transform: translateX(-50%); } }
+    @keyframes mq-rev { from { transform: translateX(-50%); } to { transform: translateX(0); } }
+    .mq { display: flex; width: max-content; }
+    .mq-fwd { animation: mq-fwd 24s linear infinite; }
+    .mq-rev { animation: mq-rev 30s linear infinite; }
+    .mq:hover { animation-play-state: paused; }
+
+    /* ============================================================
+       GLITCH
+    ============================================================ */
+    @keyframes glitch {
+      0%,100% { clip-path: none; transform: translate(0); }
+      20% { clip-path: inset(20% 0 60% 0); transform: translate(-4px, 2px); color: var(--y); }
+      40% { clip-path: inset(60% 0 10% 0); transform: translate(4px, -2px); color: #ff003c; }
+      60% { clip-path: inset(40% 0 30% 0); transform: translate(-2px,  0); color: #00f7ff; }
+      80% { clip-path: none; transform: translate(0); }
+    }
+    .glitch:hover { animation: glitch 0.5s steps(2) forwards; }
+
+    /* ============================================================
+       GRID BACKGROUND TEXTURE
+    ============================================================ */
+    .grid-bg {
+      background-image:
+        linear-gradient(rgba(255,255,255,0.02) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255,255,255,0.02) 1px, transparent 1px);
+      background-size: 60px 60px;
+    }
+
+    /* ============================================================
+       NAVBAR
+    ============================================================ */
+    .navbar {
+      background: rgba(11,11,11,0.9);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    /* ============================================================
+       HERO
+    ============================================================ */
+    .hero-title {
+      font-family: var(--font-display);
+      font-size: clamp(4.2rem, 14vw, 11rem);
+      line-height: 0.88;
+      letter-spacing: -0.01em;
+      font-weight: 900;
+    }
+
+    /* ============================================================
+       SEPARADOR AMARILLO
+    ============================================================ */
+    .rule-y {
+      display: block;
+      width: 100%;
+      height: 1px;
+      background: linear-gradient(90deg, var(--y) 0%, rgba(255,230,0,0.2) 100%);
+      margin: 0;
+    }
+
+    /* ============================================================
+       T-SHIRT MOCKUP SVG
+    ============================================================ */
+    #tshirt-body, #tshirt-sl, #tshirt-sr, #tshirt-collar-fill {
+      transition: fill 0.4s cubic-bezier(.4,0,.2,1);
+    }
+
+    /* ============================================================
+       SELECTORES CÍRCULO
+    ============================================================ */
+    .cc {
+      width: 40px; height: 40px;
+      border-radius: 50%;
+      border: 2.5px solid transparent;
+      cursor: pointer;
+      transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+      flex-shrink: 0;
+    }
+    .cc:hover   { transform: scale(1.15); border-color: var(--y); }
+    .cc.active  { border-color: var(--y); box-shadow: 0 0 0 3px rgba(255,230,0,0.2); transform: scale(1.1); }
+    .cc-bk { background: #1c1c1c; border-color: #3a3a3a; }
+    .cc-wh { background: #f2f2f2; }
+    .cc-ye { background: var(--y); }
+
+    /* ============================================================
+       TALLAS
+    ============================================================ */
+    .sz {
+      min-width: 52px; height: 52px;
+      border: 1.5px solid #252525;
+      color: #555;
+      font-family: var(--font-display);
+      font-weight: 900;
+      font-size: 0.8rem;
+      cursor: pointer;
+      transition: all 0.18s ease;
+      background: transparent;
+      border-radius: 10px;
+      letter-spacing: 0.05em;
+    }
+    .sz:hover  { border-color: var(--y); color: var(--y); }
+    .sz.active { border-color: var(--y); background: var(--y); color: var(--bk); }
+
+    /* ============================================================
+       TEXTAREA
+    ============================================================ */
+    .txt {
+      background: #0c0c0c;
+      border: 1.5px solid #1e1e1e;
+      color: #fff;
+      font-family: var(--font-body);
+      font-size: 0.875rem;
+      line-height: 1.65;
+      transition: border-color 0.2s ease, box-shadow 0.2s ease;
+      resize: none;
+      width: 100%;
+      border-radius: 14px;
+      padding: 16px 18px;
+    }
+    .txt:focus        { outline: none; border-color: var(--y); box-shadow: 0 0 0 3px rgba(255,230,0,0.07); }
+    .txt::placeholder { color: #3a3a3a; }
+
+    /* ============================================================
+       BOTONES
+    ============================================================ */
+    .btn-wa {
+      background: #25D366;
+      color: #fff;
+      font-family: var(--font-display);
+      letter-spacing: 0.08em;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+    .btn-wa:hover { transform: translateY(-3px); box-shadow: 0 16px 40px rgba(37,211,102,0.4); }
+
+    .btn-wompi {
+      background: transparent;
+      border: 1.5px solid var(--y);
+      color: var(--y);
+      font-family: var(--font-display);
+      letter-spacing: 0.08em;
+      transition: all 0.2s ease;
+    }
+    .btn-wompi:hover {
+      background: var(--y); color: var(--bk);
+      transform: translateY(-3px); box-shadow: 0 16px 40px rgba(255,230,0,0.25);
+    }
+
+    /* CTA principal PULSE */
+    @keyframes pulse-y {
+      0%,100% { box-shadow: 0 0 0 0   rgba(255,230,0,.5); }
+      50%      { box-shadow: 0 0 0 16px rgba(255,230,0,0); }
+    }
+    .pulse { animation: pulse-y 2.4s ease infinite; }
+
+    /* ============================================================
+       CARDS FEATURE
+    ============================================================ */
+    .feat {
+      border: 1px solid #141414;
+      transition: border-color 0.3s ease, transform 0.3s ease;
+    }
+    .feat:hover { border-color: var(--y); transform: translateY(-6px); }
+
+    /* ============================================================
+       PRECIO
+    ============================================================ */
+    .price {
+      font-family: var(--font-display);
+      font-size: 2.8rem;
+      color: var(--y);
+      letter-spacing: -0.02em;
+      line-height: 1;
+    }
+
+    /* ============================================================
+       QTY COUNTER
+    ============================================================ */
+    .qty-btn {
+      width: 42px; height: 42px;
+      border-radius: 50%;
+      border: 1.5px solid #252525;
+      color: #666;
+      font-size: 1.3rem;
+      font-weight: 300;
+      cursor: pointer;
+      background: transparent;
+      transition: border-color 0.18s, color 0.18s;
+      display: flex; align-items: center; justify-content: center;
+      line-height: 1;
+      font-family: var(--font-body);
+    }
+    .qty-btn:hover { border-color: var(--y); color: var(--y); }
+
+    /* ============================================================
+       FLOATING WA
+    ============================================================ */
+    .fab {
+      background: #25D366;
+      box-shadow: 0 8px 32px rgba(37,211,102,0.45);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+    .fab:hover { transform: scale(1.08) translateY(-2px); box-shadow: 0 16px 48px rgba(37,211,102,0.55); }
+
+    /* ============================================================
+       MOBILE TWEAKS
+    ============================================================ */
+    @media (max-width: 640px) {
+      .price { font-size: 2.2rem; }
+      .hero-title { line-height: 0.9; }
+    }
+
+    /* Divider */
+    .divider { height: 1px; background: linear-gradient(90deg, transparent, #1e1e1e, transparent); }
+
+    /* Eyebrow label */
+    .label-y {
+      font-family: var(--font-display);
+      font-size: 0.65rem;
+      letter-spacing: 0.22em;
+      color: var(--y);
+    }
+
+    /* STAT large number */
+    .stat-num {
+      font-family: var(--font-display);
+      font-size: clamp(2.6rem, 7vw, 4.5rem);
+      color: var(--y);
+      line-height: 1;
+      letter-spacing: -0.02em;
+    }
+
+    /* ============================================================
+       CATÁLOGO — Sección de productos listos para venta
+    ============================================================ */
+
+    /* Tabs de filtro */
+    .filter-tab {
+      font-family: var(--font-display);
+      font-size: 0.62rem;
+      font-weight: 900;
+      letter-spacing: 0.16em;
+      padding: 10px 22px;
+      border-radius: 50px;
+      border: 1.5px solid #1e1e1e;
+      color: #444;
+      background: transparent;
+      cursor: pointer;
+      transition: all 0.18s ease;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .filter-tab:hover  { border-color: var(--y); color: var(--y); }
+    .filter-tab.active { background: var(--y); color: var(--bk); border-color: var(--y); }
+
+    /* Tarjeta de producto */
+    .product-card {
+      border: 1px solid #141414;
+      border-radius: 18px;
+      overflow: hidden;
+      transition: border-color 0.28s ease, transform 0.28s ease, box-shadow 0.28s ease;
+      background: #0a0a0a;
+      cursor: pointer;
+    }
+    .product-card:hover {
+      border-color: var(--y);
+      transform: translateY(-6px);
+      box-shadow: 0 20px 60px rgba(0,0,0,0.5);
+    }
+
+    /* Contenedor imagen */
+    .product-img {
+      aspect-ratio: 1 / 1;
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      background: #0d0d0d;
+    }
+
+    /* Textura de fondo en el área imagen */
+    .product-img::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background-image:
+        linear-gradient(rgba(255,255,255,0.015) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255,255,255,0.015) 1px, transparent 1px);
+      background-size: 30px 30px;
+      pointer-events: none;
+    }
+
+    /* Overlay quick-buy — sube desde abajo al hover */
+    .quick-buy {
+      position: absolute;
+      bottom: 0; left: 0; right: 0;
+      background: var(--y);
+      padding: 13px 16px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      transform: translateY(100%);
+      transition: transform 0.22s cubic-bezier(.4,0,.2,1);
+      font-family: var(--font-display);
+      font-size: 0.62rem;
+      font-weight: 900;
+      letter-spacing: 0.16em;
+      color: var(--bk);
+      cursor: pointer;
+      border: none;
+      width: 100%;
+    }
+    .product-card:hover .quick-buy { transform: translateY(0); }
+
+    /* Badges */
+    .prod-badge {
+      position: absolute;
+      top: 12px; left: 12px;
+      font-family: var(--font-display);
+      font-size: 0.52rem;
+      font-weight: 900;
+      letter-spacing: 0.14em;
+      padding: 4px 9px;
+      border-radius: 4px;
+      z-index: 3;
+      line-height: 1.4;
+    }
+    .badge-hit  { background: #fff;     color: #0B0B0B; }
+    .badge-new  { background: var(--y); color: #0B0B0B; }
+    .badge-last { background: #e63232; color: #fff;    }
+
+    /* Círculos de color en cada tarjeta */
+    .prod-swatch {
+      width: 13px; height: 13px;
+      border-radius: 50%;
+      border: 1.5px solid #333;
+      cursor: default;
+      flex-shrink: 0;
+      transition: transform 0.15s;
+    }
+    .prod-swatch.active-swatch { border-color: var(--y); }
+
+    /* Ocultar tarjeta filtrada */
+    .product-card.hidden-item { display: none !important; }
+
+    /* Scroll horizontal del filtro en mobile */
+    .filter-scroll {
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+      scrollbar-width: none;
+    }
+    .filter-scroll::-webkit-scrollbar { display: none; }
+  </style>
+</head>
+
+<body class="bg-[#0B0B0B] text-white overflow-x-hidden">
+
+  <!-- ================================================================
+       MARQUEE SUPERIOR — sticky arriba del todo
+  ================================================================ -->
+  <div class="overflow-hidden" style="background:var(--y); position:sticky; top:0; z-index:100; border-bottom:1px solid rgba(0,0,0,0.15);">
+    <div class="mq mq-fwd py-[7px]">
+      <span class="f-display font-black text-[#0B0B0B] text-[0.6rem] tracking-[0.22em] px-8 whitespace-nowrap">★ TU ESTILO, TU REGLA</span>
+      <span class="f-display font-black text-[#0B0B0B] text-[0.6rem] tracking-[0.22em] px-8 whitespace-nowrap">★ EDICIÓN LIMITADA</span>
+      <span class="f-display font-black text-[#0B0B0B] text-[0.6rem] tracking-[0.22em] px-8 whitespace-nowrap">★ ENVÍOS A TODO COLOMBIA</span>
+      <span class="f-display font-black text-[#0B0B0B] text-[0.6rem] tracking-[0.22em] px-8 whitespace-nowrap">★ CALIDAD PREMIUM</span>
+      <span class="f-display font-black text-[#0B0B0B] text-[0.6rem] tracking-[0.22em] px-8 whitespace-nowrap">★ PAGO SEGURO WOMPI</span>
+      <span class="f-display font-black text-[#0B0B0B] text-[0.6rem] tracking-[0.22em] px-8 whitespace-nowrap">★ DISEÑO 100% ORIGINAL</span>
+      <span class="f-display font-black text-[#0B0B0B] text-[0.6rem] tracking-[0.22em] px-8 whitespace-nowrap">★ TU ESTILO, TU REGLA</span>
+      <span class="f-display font-black text-[#0B0B0B] text-[0.6rem] tracking-[0.22em] px-8 whitespace-nowrap">★ EDICIÓN LIMITADA</span>
+      <span class="f-display font-black text-[#0B0B0B] text-[0.6rem] tracking-[0.22em] px-8 whitespace-nowrap">★ ENVÍOS A TODO COLOMBIA</span>
+      <span class="f-display font-black text-[#0B0B0B] text-[0.6rem] tracking-[0.22em] px-8 whitespace-nowrap">★ CALIDAD PREMIUM</span>
+      <span class="f-display font-black text-[#0B0B0B] text-[0.6rem] tracking-[0.22em] px-8 whitespace-nowrap">★ PAGO SEGURO WOMPI</span>
+      <span class="f-display font-black text-[#0B0B0B] text-[0.6rem] tracking-[0.22em] px-8 whitespace-nowrap">★ DISEÑO 100% ORIGINAL</span>
+    </div>
+  </div>
+
+  <!-- ================================================================
+       NAVBAR
+  ================================================================ -->
+  <nav class="navbar fixed top-[28px] left-0 right-0 z-50 flex items-center justify-between px-6 py-3.5 sm:px-10">
+
+    <!-- Logo — Monument Extended con letter-spacing ajustado -->
+    <a href="/" aria-label="Stampush — inicio"
+       class="f-display font-black text-[1.05rem] sm:text-[1.15rem] tracking-[0.28em] text-white hover:text-[#FFE600] transition-colors"
+       style="letter-spacing:0.3em;">
+      STAMPUSH
+    </a>
+
+    <!-- Centro: links desktop -->
+    <div class="hidden md:flex items-center gap-7">
+      <a href="#catalogo"      class="f-display font-black text-[0.6rem] tracking-[0.14em] text-gray-500 hover:text-white transition-colors">CATÁLOGO</a>
+      <a href="#como-funciona" class="f-display font-black text-[0.6rem] tracking-[0.14em] text-gray-500 hover:text-white transition-colors">PROCESO</a>
+      <a href="#simulador"     class="f-display font-black text-[0.6rem] tracking-[0.14em] text-gray-500 hover:text-white transition-colors">DISEÑA</a>
+    </div>
+
+    <!-- Derecha -->
+    <div class="flex items-center gap-4">
+      <span class="f-display font-black text-[0.55rem] tracking-[0.14em] px-2.5 py-1 rounded-sm"
+            style="background:var(--y); color:var(--bk);">NUEVO</span>
+      <a href="#simulador"
+         class="hidden sm:inline-flex items-center gap-2 f-display font-black text-[0.65rem] tracking-[0.12em] text-[#0B0B0B] bg-[#FFE600] px-5 py-2.5 rounded-full hover:scale-105 transition-transform">
+        🎨 DISEÑA YA
+      </a>
+    </div>
+  </nav>
+
+  <!-- ================================================================
+       HERO
+  ================================================================ -->
+  <header class="grid-bg relative min-h-screen flex flex-col justify-center pt-28 pb-16 px-6 sm:px-10 overflow-hidden" role="banner">
+
+    <!-- Glow decorativo -->
+    <div aria-hidden="true" class="pointer-events-none absolute inset-0">
+      <div class="absolute top-0 left-1/2 -translate-x-1/2 w-[600px] h-[600px] rounded-full"
+           style="background:radial-gradient(circle, rgba(255,230,0,0.06) 0%, transparent 70%); top:-100px;"></div>
+    </div>
+
+    <div class="relative z-10 max-w-7xl mx-auto w-full">
+
+      <!-- Layout: copy a la izq, ficha a la dcha en desktop -->
+      <div class="grid grid-cols-1 lg:grid-cols-[1fr_auto] gap-10 lg:gap-20 items-end">
+
+        <!-- TEXTO HERO -->
+        <div>
+
+          <!-- Pill status -->
+          <div class="inline-flex items-center gap-2 mb-8 px-4 py-2 rounded-full border border-[#1e1e1e] bg-[#0d0d0d]">
+            <span class="w-2 h-2 rounded-full bg-green-400 animate-pulse flex-shrink-0"></span>
+            <span class="f-display text-[0.58rem] tracking-[0.22em] text-gray-500">ABIERTO AHORA — COLOMBIA 🇨🇴</span>
+          </div>
+
+          <!-- Headline principal -->
+          <h1 class="hero-title f-display glitch select-none" aria-label="Estampa Tu Identidad">
+            <span class="stroke-y block">ESTAMPA</span>
+            <span class="text-white block">TU</span>
+            <span class="block" style="color:var(--y);">IDENTIDAD.</span>
+          </h1>
+
+          <!-- Regla amarilla -->
+          <span class="rule-y mt-8 mb-7 block" style="max-width:520px;"></span>
+
+          <!-- Subheadline -->
+          <p class="f-body text-gray-400 leading-relaxed max-w-md mb-10"
+             style="font-size:clamp(0.9rem, 2vw, 1.05rem);">
+            Camisetas personalizadas que no existen en ninguna vitrina.
+            Diseña lo que imaginas&nbsp;— lo hacemos realidad.
+            <strong style="color:var(--y); font-weight:600;">Sin límites.</strong>
+          </p>
+
+          <!-- CTAs -->
+          <div class="flex flex-wrap gap-4">
+            <a href="#simulador"
+               class="pulse f-display font-black text-[#0B0B0B] bg-[#FFE600] px-8 py-4 rounded-full text-[0.78rem] tracking-[0.14em] hover:scale-105 transition-transform">
+              🎨 DISEÑA LA TUYA
+            </a>
+            <a href="#como-funciona"
+               class="f-display font-black text-white border border-[#2a2a2a] px-8 py-4 rounded-full text-[0.78rem] tracking-[0.14em] hover:border-[var(--y)] hover:text-[var(--y)] transition-colors">
+              CÓMO FUNCIONA →
+            </a>
+          </div>
+        </div>
+
+        <!-- STATS TARJETA lateral -->
+        <aside aria-label="Indicadores de Stampush"
+               class="hidden lg:flex flex-col gap-0 border border-[#1a1a1a] rounded-2xl overflow-hidden self-center bg-[#0d0d0d]"
+               style="min-width:220px;">
+          <div class="px-8 py-6 border-b border-[#1a1a1a]">
+            <div class="stat-num">+500</div>
+            <p class="f-body text-[0.72rem] text-gray-600 tracking-widest mt-1">CLIENTES FELICES</p>
+          </div>
+          <div class="px-8 py-6 border-b border-[#1a1a1a]">
+            <div class="stat-num">48<span class="text-2xl">h</span></div>
+            <p class="f-body text-[0.72rem] text-gray-600 tracking-widest mt-1">ENTREGA EXPRESS</p>
+          </div>
+          <div class="px-8 py-6">
+            <div class="stat-num">100<span class="text-2xl">%</span></div>
+            <p class="f-body text-[0.72rem] text-gray-600 tracking-widest mt-1">CALIDAD GARANTIZADA</p>
+          </div>
+        </aside>
+      </div>
+
+      <!-- Stats mobile — row -->
+      <div class="flex lg:hidden gap-8 mt-12 pt-8 border-t border-[#141414]">
+        <div><div class="stat-num">+500</div><p class="f-body text-[0.65rem] text-gray-600 tracking-widest mt-0.5">CLIENTES</p></div>
+        <div class="w-px bg-[#1a1a1a]"></div>
+        <div><div class="stat-num">48h</div><p class="f-body text-[0.65rem] text-gray-600 tracking-widest mt-0.5">ENTREGA</p></div>
+        <div class="w-px bg-[#1a1a1a]"></div>
+        <div><div class="stat-num">100%</div><p class="f-body text-[0.65rem] text-gray-600 tracking-widest mt-0.5">GARANTÍA</p></div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ================================================================
+       CÓMO FUNCIONA
+  ================================================================ -->
+  <section id="como-funciona" class="py-24 px-6 sm:px-10" aria-labelledby="h-proceso">
+
+    <div class="max-w-7xl mx-auto">
+
+      <div class="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-4 mb-14">
+        <div>
+          <p class="label-y mb-2">EL PROCESO</p>
+          <h2 id="h-proceso" class="f-display font-black leading-none"
+              style="font-size:clamp(2.2rem, 5.5vw, 3.8rem);">
+            En 3 pasos<br/><span class="stroke-w">sin complicaciones.</span>
+          </h2>
+        </div>
+        <a href="#simulador"
+           class="f-display font-black text-[0.7rem] tracking-[0.14em] text-[var(--y)] border border-[var(--y)] px-5 py-3 rounded-full hover:bg-[var(--y)] hover:text-[var(--bk)] transition-all self-start sm:self-auto flex-shrink-0">
+          EMPIEZA AHORA →
+        </a>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-px bg-[#141414]">
+
+        <article class="feat bg-[#0B0B0B] p-8 md:p-10">
+          <p class="f-display font-black text-[5.5rem] leading-none mb-6 stroke-y-lg opacity-10">01</p>
+          <h3 class="f-display font-black text-lg tracking-wide mb-3">ELIGE TU CAMISETA</h3>
+          <p class="f-body text-gray-500 text-sm leading-relaxed">Selecciona el color (negro, blanco o amarillo) y la talla que más va con tu vibra.</p>
+        </article>
+
+        <article class="feat bg-[#0B0B0B] p-8 md:p-10">
+          <p class="f-display font-black text-[5.5rem] leading-none mb-6 stroke-y-lg opacity-10">02</p>
+          <h3 class="f-display font-black text-lg tracking-wide mb-3">DESCRIBE TU DISEÑO</h3>
+          <p class="f-body text-gray-500 text-sm leading-relaxed">Cuéntanos tu idea o pega el link de tu imagen. Nuestro equipo lo convierte en arte real.</p>
+        </article>
+
+        <article class="feat bg-[#0B0B0B] p-8 md:p-10">
+          <p class="f-display font-black text-[5.5rem] leading-none mb-6 stroke-y-lg opacity-10">03</p>
+          <h3 class="f-display font-black text-lg tracking-wide mb-3">PAGA Y RECIBE</h3>
+          <p class="f-body text-gray-500 text-sm leading-relaxed">WhatsApp o tarjeta/PSE vía Wompi. Tu camiseta llega a tu puerta en 48 horas hábiles.</p>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- ================================================================
+       CATÁLOGO — "Tu camisa en vitrina, lista para tu closet"
+  ================================================================ -->
+  <section id="catalogo" class="py-24 px-6 sm:px-10" aria-labelledby="h-catalogo">
+    <div class="max-w-7xl mx-auto">
+
+      <!-- Header -->
+      <div class="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-6 mb-12">
+        <div>
+          <p class="label-y mb-3">COLECCIÓN ACTUAL</p>
+          <h2 id="h-catalogo" class="f-display font-black leading-none"
+              style="font-size:clamp(2.2rem, 5.5vw, 3.8rem);">
+            Tu camiseta en la vitrina,<br/>
+            <span style="color:var(--y);">lista para tu closet.</span>
+          </h2>
+        </div>
+        <p class="f-body text-gray-500 text-sm leading-relaxed max-w-xs">
+          Diseños exclusivos listos para envío inmediato. Cada pieza es edición limitada — cuando se acaban, se acaban.
+        </p>
+      </div>
+
+      <!-- Filtros -->
+      <div class="filter-scroll flex gap-2 mb-10 pb-1">
+        <button class="filter-tab active" onclick="filterCatalog(this,'todos')">TODOS</button>
+        <button class="filter-tab" onclick="filterCatalog(this,'streetwear')">STREETWEAR</button>
+        <button class="filter-tab" onclick="filterCatalog(this,'urbano')">URBANO</button>
+        <button class="filter-tab" onclick="filterCatalog(this,'minimalista')">MINIMALISTA</button>
+      </div>
+
+      <!-- Grid de productos -->
+      <div id="product-grid"
+           class="grid grid-cols-2 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-5">
+
+        <!-- ══ PRODUCTO 1: NEVER FADE ══ -->
+        <article class="product-card" data-cat="streetwear"
+                 aria-label="Camiseta NEVER FADE - $65.000">
+          <div class="product-img">
+            <span class="prod-badge badge-hit">★ MÁS VENDIDA</span>
+            <svg viewBox="0 0 260 280" fill="none" xmlns="http://www.w3.org/2000/svg"
+                 class="w-48 h-48" aria-hidden="true">
+              <ellipse cx="130" cy="273" rx="72" ry="6" fill="rgba(0,0,0,0.5)"/>
+              <path d="M66 46 L20 84 L50 97 L50 234 L210 234 L210 97 L240 84 L194 46 C184 77 161 93 130 93 C99 93 76 77 66 46Z" fill="#1c1c1c" stroke="#2a2a2a" stroke-width="1"/>
+              <path d="M66 46 L20 84 L50 97 L70 70Z" fill="#161616" stroke="#222" stroke-width="1"/>
+              <path d="M194 46 L240 84 L210 97 L190 70Z" fill="#161616" stroke="#222" stroke-width="1"/>
+              <path d="M66 46 C76 77 99 93 130 93 C161 93 184 77 194 46" fill="none" stroke="#2e2e2e" stroke-width="1.5"/>
+              <!-- Diseño chest: texto bold "NEVER FADE" -->
+              <text x="130" y="143" text-anchor="middle" font-size="17" fill="white" font-family="Arial Black, sans-serif" font-weight="900" letter-spacing="-0.5">NEVER</text>
+              <text x="130" y="163" text-anchor="middle" font-size="17" fill="white" font-family="Arial Black, sans-serif" font-weight="900" letter-spacing="-0.5">FADE</text>
+              <line x1="92" y1="170" x2="168" y2="170" stroke="white" stroke-width="0.8" opacity="0.3"/>
+              <text x="130" y="181" text-anchor="middle" font-size="5.5" fill="white" font-family="monospace" letter-spacing="2" opacity="0.35">STAMPUSH EST. 2025</text>
+              <text x="130" y="224" text-anchor="middle" font-size="5" fill="#2e2e2e" font-family="monospace" letter-spacing="3">STAMPUSH</text>
+            </svg>
+            <button class="quick-buy" onclick="buyProduct('NEVER FADE','Negro','65.000')">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+              QUIERO ESTA
+            </button>
+          </div>
+          <div class="p-4">
+            <div class="flex items-start justify-between gap-2 mb-1.5">
+              <h3 class="f-display font-black text-sm tracking-wide leading-tight">NEVER FADE</h3>
+              <span class="f-display font-black text-sm flex-shrink-0" style="color:var(--y);">$65K</span>
+            </div>
+            <p class="f-body text-[0.68rem] text-gray-600 mb-3">Streetwear / Unisex</p>
+            <div class="flex items-center gap-1.5">
+              <div class="prod-swatch active-swatch" style="background:#1c1c1c;" title="Negro"></div>
+              <div class="prod-swatch" style="background:#f0f0f0;" title="Blanco"></div>
+            </div>
+          </div>
+        </article>
+
+        <!-- ══ PRODUCTO 2: GHOST MODE ══ -->
+        <article class="product-card" data-cat="urbano"
+                 aria-label="Camiseta GHOST MODE - $65.000">
+          <div class="product-img">
+            <span class="prod-badge badge-new">NUEVO</span>
+            <svg viewBox="0 0 260 280" fill="none" xmlns="http://www.w3.org/2000/svg"
+                 class="w-48 h-48" aria-hidden="true">
+              <ellipse cx="130" cy="273" rx="72" ry="6" fill="rgba(0,0,0,0.25)"/>
+              <path d="M66 46 L20 84 L50 97 L50 234 L210 234 L210 97 L240 84 L194 46 C184 77 161 93 130 93 C99 93 76 77 66 46Z" fill="#f0f0f0" stroke="#d8d8d8" stroke-width="1"/>
+              <path d="M66 46 L20 84 L50 97 L70 70Z" fill="#e4e4e4" stroke="#ccc" stroke-width="1"/>
+              <path d="M194 46 L240 84 L210 97 L190 70Z" fill="#e4e4e4" stroke="#ccc" stroke-width="1"/>
+              <path d="M66 46 C76 77 99 93 130 93 C161 93 184 77 194 46" fill="none" stroke="#ccc" stroke-width="1.5"/>
+              <!-- Diseño: fantasma -->
+              <path d="M130 115 C118 115 108 125 108 139 L108 166 L115 161 L122 166 L130 161 L138 166 L145 161 L152 166 L152 139 C152 125 142 115 130 115Z" fill="#1a1a1a"/>
+              <circle cx="122" cy="136" r="4" fill="white"/>
+              <circle cx="138" cy="136" r="4" fill="white"/>
+              <circle cx="123" cy="137" r="2" fill="#1a1a1a"/>
+              <circle cx="139" cy="137" r="2" fill="#1a1a1a"/>
+              <text x="130" y="184" text-anchor="middle" font-size="6" fill="#888" font-family="monospace" letter-spacing="3">GHOST MODE</text>
+              <text x="130" y="224" text-anchor="middle" font-size="5" fill="#bbb" font-family="monospace" letter-spacing="3">STAMPUSH</text>
+            </svg>
+            <button class="quick-buy" onclick="buyProduct('GHOST MODE','Blanco','65.000')">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+              QUIERO ESTA
+            </button>
+          </div>
+          <div class="p-4">
+            <div class="flex items-start justify-between gap-2 mb-1.5">
+              <h3 class="f-display font-black text-sm tracking-wide leading-tight">GHOST MODE</h3>
+              <span class="f-display font-black text-sm flex-shrink-0" style="color:var(--y);">$65K</span>
+            </div>
+            <p class="f-body text-[0.68rem] text-gray-600 mb-3">Urbano / Unisex</p>
+            <div class="flex items-center gap-1.5">
+              <div class="prod-swatch active-swatch" style="background:#f0f0f0; border-color:#bbb;" title="Blanco"></div>
+              <div class="prod-swatch" style="background:#1c1c1c;" title="Negro"></div>
+            </div>
+          </div>
+        </article>
+
+        <!-- ══ PRODUCTO 3: RIOT ══ -->
+        <article class="product-card" data-cat="streetwear"
+                 aria-label="Camiseta RIOT - $65.000">
+          <div class="product-img">
+            <span class="prod-badge badge-new">NUEVO</span>
+            <svg viewBox="0 0 260 280" fill="none" xmlns="http://www.w3.org/2000/svg"
+                 class="w-48 h-48" aria-hidden="true">
+              <ellipse cx="130" cy="273" rx="72" ry="6" fill="rgba(0,0,0,0.4)"/>
+              <path d="M66 46 L20 84 L50 97 L50 234 L210 234 L210 97 L240 84 L194 46 C184 77 161 93 130 93 C99 93 76 77 66 46Z" fill="#FFE600" stroke="#e6d800" stroke-width="1"/>
+              <path d="M66 46 L20 84 L50 97 L70 70Z" fill="#f0d900" stroke="#e0cc00" stroke-width="1"/>
+              <path d="M194 46 L240 84 L210 97 L190 70Z" fill="#f0d900" stroke="#e0cc00" stroke-width="1"/>
+              <path d="M66 46 C76 77 99 93 130 93 C161 93 184 77 194 46" fill="none" stroke="#d4bf00" stroke-width="1.5"/>
+              <!-- Diseño: "RIOT" bold en negro -->
+              <text x="130" y="152" text-anchor="middle" font-size="30" fill="#0B0B0B" font-family="Arial Black, sans-serif" font-weight="900" letter-spacing="1">RIOT</text>
+              <line x1="95" y1="158" x2="165" y2="158" stroke="#0B0B0B" stroke-width="1" opacity="0.3"/>
+              <text x="130" y="169" text-anchor="middle" font-size="5.5" fill="#0B0B0B" font-family="monospace" letter-spacing="3" opacity="0.5">★ EST. 2025 ★</text>
+              <text x="130" y="224" text-anchor="middle" font-size="5" fill="#c8b500" font-family="monospace" letter-spacing="3">STAMPUSH</text>
+            </svg>
+            <button class="quick-buy" onclick="buyProduct('RIOT','Amarillo','65.000')">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+              QUIERO ESTA
+            </button>
+          </div>
+          <div class="p-4">
+            <div class="flex items-start justify-between gap-2 mb-1.5">
+              <h3 class="f-display font-black text-sm tracking-wide leading-tight">RIOT</h3>
+              <span class="f-display font-black text-sm flex-shrink-0" style="color:var(--y);">$65K</span>
+            </div>
+            <p class="f-body text-[0.68rem] text-gray-600 mb-3">Streetwear / Unisex</p>
+            <div class="flex items-center gap-1.5">
+              <div class="prod-swatch active-swatch" style="background:#FFE600; border-color:#c8b500;" title="Amarillo"></div>
+              <div class="prod-swatch" style="background:#1c1c1c;" title="Negro"></div>
+            </div>
+          </div>
+        </article>
+
+        <!-- ══ PRODUCTO 4: VOID ══ -->
+        <article class="product-card" data-cat="minimalista"
+                 aria-label="Camiseta VOID - $65.000">
+          <div class="product-img">
+            <svg viewBox="0 0 260 280" fill="none" xmlns="http://www.w3.org/2000/svg"
+                 class="w-48 h-48" aria-hidden="true">
+              <ellipse cx="130" cy="273" rx="72" ry="6" fill="rgba(0,0,0,0.5)"/>
+              <path d="M66 46 L20 84 L50 97 L50 234 L210 234 L210 97 L240 84 L194 46 C184 77 161 93 130 93 C99 93 76 77 66 46Z" fill="#181818" stroke="#242424" stroke-width="1"/>
+              <path d="M66 46 L20 84 L50 97 L70 70Z" fill="#111" stroke="#1e1e1e" stroke-width="1"/>
+              <path d="M194 46 L240 84 L210 97 L190 70Z" fill="#111" stroke="#1e1e1e" stroke-width="1"/>
+              <path d="M66 46 C76 77 99 93 130 93 C161 93 184 77 194 46" fill="none" stroke="#2a2a2a" stroke-width="1.5"/>
+              <!-- Diseño: círculo tachado / void -->
+              <circle cx="130" cy="148" r="28" fill="none" stroke="white" stroke-width="1.8" opacity="0.55"/>
+              <line x1="110" y1="128" x2="150" y2="168" stroke="white" stroke-width="1.8" opacity="0.55"/>
+              <circle cx="130" cy="148" r="6" fill="none" stroke="white" stroke-width="1.2" opacity="0.3"/>
+              <text x="130" y="194" text-anchor="middle" font-size="6.5" fill="white" font-family="monospace" letter-spacing="4" opacity="0.3">VOID.EXE</text>
+              <text x="130" y="224" text-anchor="middle" font-size="5" fill="#2a2a2a" font-family="monospace" letter-spacing="3">STAMPUSH</text>
+            </svg>
+            <button class="quick-buy" onclick="buyProduct('VOID','Negro','65.000')">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+              QUIERO ESTA
+            </button>
+          </div>
+          <div class="p-4">
+            <div class="flex items-start justify-between gap-2 mb-1.5">
+              <h3 class="f-display font-black text-sm tracking-wide leading-tight">VOID</h3>
+              <span class="f-display font-black text-sm flex-shrink-0" style="color:var(--y);">$65K</span>
+            </div>
+            <p class="f-body text-[0.68rem] text-gray-600 mb-3">Minimalista / Unisex</p>
+            <div class="flex items-center gap-1.5">
+              <div class="prod-swatch active-swatch" style="background:#181818;" title="Negro"></div>
+            </div>
+          </div>
+        </article>
+
+        <!-- ══ PRODUCTO 5: PURE ══ -->
+        <article class="product-card" data-cat="minimalista"
+                 aria-label="Camiseta PURE - $65.000">
+          <div class="product-img">
+            <svg viewBox="0 0 260 280" fill="none" xmlns="http://www.w3.org/2000/svg"
+                 class="w-48 h-48" aria-hidden="true">
+              <ellipse cx="130" cy="273" rx="72" ry="6" fill="rgba(0,0,0,0.2)"/>
+              <path d="M66 46 L20 84 L50 97 L50 234 L210 234 L210 97 L240 84 L194 46 C184 77 161 93 130 93 C99 93 76 77 66 46Z" fill="#f5f5f5" stroke="#e0e0e0" stroke-width="1"/>
+              <path d="M66 46 L20 84 L50 97 L70 70Z" fill="#eaeaea" stroke="#d5d5d5" stroke-width="1"/>
+              <path d="M194 46 L240 84 L210 97 L190 70Z" fill="#eaeaea" stroke="#d5d5d5" stroke-width="1"/>
+              <path d="M66 46 C76 77 99 93 130 93 C161 93 184 77 194 46" fill="none" stroke="#d0d0d0" stroke-width="1.5"/>
+              <!-- Diseño minimalista: líneas y texto pequeño -->
+              <line x1="100" y1="138" x2="160" y2="138" stroke="#1a1a1a" stroke-width="0.8" opacity="0.4"/>
+              <text x="130" y="152" text-anchor="middle" font-size="13" fill="#1a1a1a" font-family="monospace" letter-spacing="6" font-weight="300">PURE</text>
+              <line x1="100" y1="158" x2="160" y2="158" stroke="#1a1a1a" stroke-width="0.8" opacity="0.4"/>
+              <text x="130" y="174" text-anchor="middle" font-size="5" fill="#888" font-family="monospace" letter-spacing="2">001 / 100</text>
+              <text x="130" y="224" text-anchor="middle" font-size="5" fill="#b0b0b0" font-family="monospace" letter-spacing="3">STAMPUSH</text>
+            </svg>
+            <button class="quick-buy" onclick="buyProduct('PURE','Blanco','65.000')">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+              QUIERO ESTA
+            </button>
+          </div>
+          <div class="p-4">
+            <div class="flex items-start justify-between gap-2 mb-1.5">
+              <h3 class="f-display font-black text-sm tracking-wide leading-tight">PURE</h3>
+              <span class="f-display font-black text-sm flex-shrink-0" style="color:var(--y);">$65K</span>
+            </div>
+            <p class="f-body text-[0.68rem] text-gray-600 mb-3">Minimalista / Unisex</p>
+            <div class="flex items-center gap-1.5">
+              <div class="prod-swatch active-swatch" style="background:#f5f5f5; border-color:#bbb;" title="Blanco"></div>
+              <div class="prod-swatch" style="background:#1c1c1c;" title="Negro"></div>
+            </div>
+          </div>
+        </article>
+
+        <!-- ══ PRODUCTO 6: GLITCH ══ -->
+        <article class="product-card" data-cat="streetwear"
+                 aria-label="Camiseta GLITCH - $65.000">
+          <div class="product-img">
+            <svg viewBox="0 0 260 280" fill="none" xmlns="http://www.w3.org/2000/svg"
+                 class="w-48 h-48" aria-hidden="true">
+              <ellipse cx="130" cy="273" rx="72" ry="6" fill="rgba(0,0,0,0.5)"/>
+              <path d="M66 46 L20 84 L50 97 L50 234 L210 234 L210 97 L240 84 L194 46 C184 77 161 93 130 93 C99 93 76 77 66 46Z" fill="#111" stroke="#1e1e1e" stroke-width="1"/>
+              <path d="M66 46 L20 84 L50 97 L70 70Z" fill="#0d0d0d" stroke="#181818" stroke-width="1"/>
+              <path d="M194 46 L240 84 L210 97 L190 70Z" fill="#0d0d0d" stroke="#181818" stroke-width="1"/>
+              <path d="M66 46 C76 77 99 93 130 93 C161 93 184 77 194 46" fill="none" stroke="#242424" stroke-width="1.5"/>
+              <!-- Diseño: efecto glitch RGB offset -->
+              <text x="134" y="148" text-anchor="middle" font-size="14" fill="#ff003c" font-family="Arial Black, sans-serif" font-weight="900" opacity="0.65">GLITCH</text>
+              <text x="126" y="150" text-anchor="middle" font-size="14" fill="#00f7ff" font-family="Arial Black, sans-serif" font-weight="900" opacity="0.65">GLITCH</text>
+              <text x="130" y="149" text-anchor="middle" font-size="14" fill="white" font-family="Arial Black, sans-serif" font-weight="900">GLITCH</text>
+              <rect x="100" y="153" width="60" height="2" fill="#FFE600" opacity="0.7"/>
+              <rect x="100" y="158" width="38" height="1" fill="white" opacity="0.2"/>
+              <rect x="142" y="158" width="18" height="1" fill="#ff003c" opacity="0.3"/>
+              <text x="130" y="174" text-anchor="middle" font-size="5" fill="white" font-family="monospace" letter-spacing="3" opacity="0.25">SYS.ERROR_404</text>
+              <text x="130" y="224" text-anchor="middle" font-size="5" fill="#222" font-family="monospace" letter-spacing="3">STAMPUSH</text>
+            </svg>
+            <button class="quick-buy" onclick="buyProduct('GLITCH','Negro','65.000')">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+              QUIERO ESTA
+            </button>
+          </div>
+          <div class="p-4">
+            <div class="flex items-start justify-between gap-2 mb-1.5">
+              <h3 class="f-display font-black text-sm tracking-wide leading-tight">GLITCH</h3>
+              <span class="f-display font-black text-sm flex-shrink-0" style="color:var(--y);">$65K</span>
+            </div>
+            <p class="f-body text-[0.68rem] text-gray-600 mb-3">Streetwear / Unisex</p>
+            <div class="flex items-center gap-1.5">
+              <div class="prod-swatch active-swatch" style="background:#111;" title="Negro"></div>
+            </div>
+          </div>
+        </article>
+
+        <!-- ══ PRODUCTO 7: CAOS ══ -->
+        <article class="product-card" data-cat="urbano"
+                 aria-label="Camiseta CAOS - $65.000">
+          <div class="product-img">
+            <span class="prod-badge badge-last">ÚLTIMAS</span>
+            <svg viewBox="0 0 260 280" fill="none" xmlns="http://www.w3.org/2000/svg"
+                 class="w-48 h-48" aria-hidden="true">
+              <ellipse cx="130" cy="273" rx="72" ry="6" fill="rgba(0,0,0,0.5)"/>
+              <path d="M66 46 L20 84 L50 97 L50 234 L210 234 L210 97 L240 84 L194 46 C184 77 161 93 130 93 C99 93 76 77 66 46Z" fill="#141414" stroke="#202020" stroke-width="1"/>
+              <path d="M66 46 L20 84 L50 97 L70 70Z" fill="#0e0e0e" stroke="#1a1a1a" stroke-width="1"/>
+              <path d="M194 46 L240 84 L210 97 L190 70Z" fill="#0e0e0e" stroke="#1a1a1a" stroke-width="1"/>
+              <path d="M66 46 C76 77 99 93 130 93 C161 93 184 77 194 46" fill="none" stroke="#222" stroke-width="1.5"/>
+              <!-- Diseño: triángulos geométricos caóticos -->
+              <polygon points="130,114 152,152 108,152" fill="none" stroke="white" stroke-width="1.5" opacity="0.6"/>
+              <polygon points="130,122 146,150 114,150" fill="white" opacity="0.07"/>
+              <polygon points="110,136 126,165 94,165" fill="none" stroke="#FFE600" stroke-width="1.2" opacity="0.5"/>
+              <polygon points="150,136 166,165 134,165" fill="none" stroke="white" stroke-width="1.2" opacity="0.3"/>
+              <text x="130" y="180" text-anchor="middle" font-size="7" fill="white" font-family="monospace" letter-spacing="5" opacity="0.35">CAOS</text>
+              <text x="130" y="224" text-anchor="middle" font-size="5" fill="#252525" font-family="monospace" letter-spacing="3">STAMPUSH</text>
+            </svg>
+            <button class="quick-buy" onclick="buyProduct('CAOS','Negro','65.000')">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+              QUIERO ESTA
+            </button>
+          </div>
+          <div class="p-4">
+            <div class="flex items-start justify-between gap-2 mb-1.5">
+              <h3 class="f-display font-black text-sm tracking-wide leading-tight">CAOS</h3>
+              <span class="f-display font-black text-sm flex-shrink-0" style="color:var(--y);">$65K</span>
+            </div>
+            <p class="f-body text-[0.68rem] text-gray-600 mb-3">Urbano / Unisex</p>
+            <div class="flex items-center gap-1.5">
+              <div class="prod-swatch active-swatch" style="background:#141414;" title="Negro"></div>
+              <div class="prod-swatch" style="background:#FFE600; border-color:#c8b500;" title="Amarillo"></div>
+            </div>
+          </div>
+        </article>
+
+        <!-- ══ PRODUCTO 8: CIRCUIT ══ -->
+        <article class="product-card" data-cat="urbano"
+                 aria-label="Camiseta CIRCUIT - $65.000">
+          <div class="product-img">
+            <span class="prod-badge badge-new">NUEVO</span>
+            <svg viewBox="0 0 260 280" fill="none" xmlns="http://www.w3.org/2000/svg"
+                 class="w-48 h-48" aria-hidden="true">
+              <ellipse cx="130" cy="273" rx="72" ry="6" fill="rgba(0,0,0,0.2)"/>
+              <path d="M66 46 L20 84 L50 97 L50 234 L210 234 L210 97 L240 84 L194 46 C184 77 161 93 130 93 C99 93 76 77 66 46Z" fill="#eeeeee" stroke="#d8d8d8" stroke-width="1"/>
+              <path d="M66 46 L20 84 L50 97 L70 70Z" fill="#e2e2e2" stroke="#ccc" stroke-width="1"/>
+              <path d="M194 46 L240 84 L210 97 L190 70Z" fill="#e2e2e2" stroke="#ccc" stroke-width="1"/>
+              <path d="M66 46 C76 77 99 93 130 93 C161 93 184 77 194 46" fill="none" stroke="#ccc" stroke-width="1.5"/>
+              <!-- Diseño: placa de circuito -->
+              <circle cx="130" cy="140" r="7" fill="none" stroke="#1a1a1a" stroke-width="1.5"/>
+              <circle cx="130" cy="140" r="3" fill="#1a1a1a"/>
+              <!-- Líneas de circuito -->
+              <line x1="130" y1="133" x2="130" y2="117" stroke="#1a1a1a" stroke-width="1.5"/>
+              <line x1="137" y1="140" x2="155" y2="140" stroke="#1a1a1a" stroke-width="1.5"/>
+              <line x1="123" y1="140" x2="105" y2="140" stroke="#1a1a1a" stroke-width="1.5"/>
+              <line x1="130" y1="147" x2="130" y2="163" stroke="#1a1a1a" stroke-width="1.5"/>
+              <line x1="130" y1="117" x2="115" y2="117" stroke="#1a1a1a" stroke-width="1.5"/>
+              <line x1="130" y1="117" x2="145" y2="117" stroke="#1a1a1a" stroke-width="1.5"/>
+              <!-- Nodos -->
+              <rect x="151" y="136" width="8" height="8" rx="1" fill="none" stroke="#1a1a1a" stroke-width="1.2"/>
+              <rect x="101" y="136" width="8" height="8" rx="1" fill="none" stroke="#1a1a1a" stroke-width="1.2"/>
+              <rect x="126" y="113" width="8" height="8" rx="1" fill="none" stroke="#1a1a1a" stroke-width="1.2"/>
+              <circle cx="130" cy="163" r="3.5" fill="#FFE600" stroke="#c8b500" stroke-width="1"/>
+              <circle cx="115" cy="117" r="2.5" fill="#1a1a1a"/>
+              <circle cx="145" cy="117" r="2.5" fill="#1a1a1a"/>
+              <text x="130" y="180" text-anchor="middle" font-size="6" fill="#333" font-family="monospace" letter-spacing="3.5">CIRCUIT</text>
+              <text x="130" y="224" text-anchor="middle" font-size="5" fill="#aaa" font-family="monospace" letter-spacing="3">STAMPUSH</text>
+            </svg>
+            <button class="quick-buy" onclick="buyProduct('CIRCUIT','Blanco','65.000')">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+              QUIERO ESTA
+            </button>
+          </div>
+          <div class="p-4">
+            <div class="flex items-start justify-between gap-2 mb-1.5">
+              <h3 class="f-display font-black text-sm tracking-wide leading-tight">CIRCUIT</h3>
+              <span class="f-display font-black text-sm flex-shrink-0" style="color:var(--y);">$65K</span>
+            </div>
+            <p class="f-body text-[0.68rem] text-gray-600 mb-3">Urbano / Unisex</p>
+            <div class="flex items-center gap-1.5">
+              <div class="prod-swatch active-swatch" style="background:#eeeeee; border-color:#bbb;" title="Blanco"></div>
+              <div class="prod-swatch" style="background:#1c1c1c;" title="Negro"></div>
+            </div>
+          </div>
+        </article>
+
+      </div><!-- /product-grid -->
+
+      <!-- CTA inferior del catálogo -->
+      <div class="mt-12 pt-10 border-t border-[#141414] flex flex-col sm:flex-row items-center justify-between gap-6">
+        <div>
+          <p class="f-display font-black text-base tracking-wide mb-1">¿No encontraste la que buscas?</p>
+          <p class="f-body text-sm text-gray-500">Diseña la tuya desde cero con nuestro configurador.</p>
+        </div>
+        <a href="#simulador"
+           class="pulse f-display font-black text-[#0B0B0B] bg-[#FFE600] px-8 py-4 rounded-full text-[0.75rem] tracking-[0.14em] hover:scale-105 transition-transform flex-shrink-0">
+          🎨 PERSONALIZA LA TUYA
+        </a>
+      </div>
+
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- ================================================================
+       SIMULADOR — FORMULARIO DE VENTA
+  ================================================================ -->
+  <section id="simulador" class="py-24 px-6 sm:px-10" aria-labelledby="h-config">
+    <div class="max-w-7xl mx-auto">
+
+      <!-- Header sección -->
+      <div class="text-center mb-16">
+        <p class="label-y mb-3">CONFIGÚRALA AHORA</p>
+        <h2 id="h-config" class="f-display font-black leading-none"
+            style="font-size:clamp(2.4rem, 6vw, 4.5rem);">
+          Tu camiseta,<br/><span style="color:var(--y);">tu lenguaje.</span>
+        </h2>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-10 xl:gap-16 items-start">
+
+        <!-- ══════════ IZQUIERDA: Mockup ══════════ -->
+        <div class="flex flex-col items-center">
+
+          <!-- Contenedor mockup -->
+          <div id="mockup-wrap"
+               class="relative w-full max-w-[380px] mx-auto rounded-3xl flex flex-col items-center justify-center transition-all duration-500 overflow-hidden"
+               style="background:#0d0d0d; border:1.5px solid #1c1c1c; padding:2.5rem 2rem 2rem; min-height:380px;">
+
+            <!-- Label -->
+            <span class="f-display font-black text-[0.55rem] tracking-[0.22em] text-[#282828] absolute top-5 left-6">PREVIEW</span>
+
+            <!-- ── SVG CAMISETA MEJORADA ── -->
+            <svg id="tshirt-svg" viewBox="0 0 400 420" fill="none"
+                 xmlns="http://www.w3.org/2000/svg"
+                 class="w-64 h-64 sm:w-72 sm:h-72 drop-shadow-2xl"
+                 role="img" aria-label="Vista previa de la camiseta">
+
+              <!-- Sombra base (elipse) -->
+              <ellipse cx="200" cy="408" rx="110" ry="10" fill="rgba(0,0,0,0.5)"/>
+
+              <!-- Cuerpo principal -->
+              <path id="tshirt-body"
+                d="M102 72 L32 128 L76 150 L76 358 L324 358 L324 150 L368 128 L298 72
+                   C284 118 248 142 200 142 C152 142 116 118 102 72 Z"
+                fill="#1c1c1c" stroke="#282828" stroke-width="1.5"/>
+
+              <!-- Manga izquierda -->
+              <path id="tshirt-sl"
+                d="M102 72 L32 128 L76 150 L108 108 Z"
+                fill="#161616" stroke="#222" stroke-width="1"/>
+
+              <!-- Manga derecha -->
+              <path id="tshirt-sr"
+                d="M298 72 L368 128 L324 150 L292 108 Z"
+                fill="#161616" stroke="#222" stroke-width="1"/>
+
+              <!-- Cuello (interior) -->
+              <path id="tshirt-collar-fill"
+                d="M102 72 C116 118 152 142 200 142 C248 142 284 118 298 72
+                   C290 85 268 98 200 98 C132 98 110 85 102 72 Z"
+                fill="#111" opacity="0.6"/>
+
+              <!-- Costura cuello -->
+              <path d="M102 72 C116 118 152 142 200 142 C248 142 284 118 298 72"
+                fill="none" stroke="#2a2a2a" stroke-width="1.5"/>
+
+              <!-- Sombra central (pliegue tela) -->
+              <line x1="200" y1="142" x2="200" y2="358"
+                stroke="rgba(0,0,0,0.18)" stroke-width="10"/>
+
+              <!-- Sombra lateral izq -->
+              <path d="M76 150 L76 358 L110 358 L110 150 Z"
+                fill="rgba(0,0,0,0.08)"/>
+
+              <!-- Área de diseño — recuadro guía -->
+              <rect x="138" y="178" width="124" height="116" rx="12"
+                fill="none" stroke="#FFE600" stroke-width="1.5"
+                stroke-dasharray="6 4" opacity="0.4"/>
+
+              <!-- Ícono central -->
+              <text x="200" y="246" text-anchor="middle"
+                font-size="34" fill="#FFE600" opacity="0.22" font-family="sans-serif">✦</text>
+
+              <!-- Label área diseño -->
+              <text x="200" y="270" text-anchor="middle"
+                font-size="7" fill="#FFE600" opacity="0.2"
+                font-family="monospace" letter-spacing="2.5">TU DISEÑO AQUÍ</text>
+
+              <!-- Dobladillo inferior -->
+              <line x1="76" y1="342" x2="324" y2="342"
+                stroke="#252525" stroke-width="1" opacity="0.8"/>
+
+              <!-- Etiqueta marca -->
+              <text x="200" y="352" text-anchor="middle"
+                font-size="8" fill="#2e2e2e"
+                font-family="monospace" letter-spacing="5">STAMPUSH</text>
+            </svg>
+
+            <!-- Badge estado -->
+            <div id="mockup-badge"
+                 class="absolute bottom-5 right-5 f-display font-black text-[0.6rem] tracking-[0.1em] px-3 py-1.5 rounded-full"
+                 style="background:var(--y); color:var(--bk);">
+              Negro — S
+            </div>
+          </div>
+
+          <!-- ── SELECTOR DE COLOR ── -->
+          <div class="mt-8 w-full max-w-[380px]">
+            <p class="f-display font-black text-[0.58rem] tracking-[0.22em] text-gray-600 mb-4">COLOR DE CAMISETA</p>
+            <div class="flex items-center gap-4">
+              <button class="cc cc-bk active" title="Negro"
+                      data-color="negro" data-body="#1c1c1c" data-sleeve="#161616" data-collar="#111"
+                      onclick="setColor(this)" aria-label="Color negro"></button>
+              <button class="cc cc-wh" title="Blanco"
+                      data-color="blanco" data-body="#f0f0f0" data-sleeve="#e0e0e0" data-collar="#ddd"
+                      onclick="setColor(this)" aria-label="Color blanco"></button>
+              <button class="cc cc-ye" title="Amarillo"
+                      data-color="amarillo" data-body="#FFE600" data-sleeve="#f0d900" data-collar="#e8d000"
+                      onclick="setColor(this)" aria-label="Color amarillo"></button>
+              <span id="color-label" class="f-display font-black text-sm ml-3" style="color:var(--y);">Negro</span>
+            </div>
+          </div>
+
+          <!-- ── SELECTOR DE TALLA ── -->
+          <div class="mt-7 w-full max-w-[380px]">
+            <div class="flex items-center justify-between mb-4">
+              <p class="f-display font-black text-[0.58rem] tracking-[0.22em] text-gray-600">TALLA</p>
+              <a href="#" class="f-body text-[0.68rem] text-gray-600 underline hover:text-[var(--y)] transition-colors">
+                Guía de tallas →
+              </a>
+            </div>
+            <div class="flex gap-3" role="group" aria-label="Selección de talla">
+              <button class="sz active" data-size="S"  onclick="setSize(this)" aria-pressed="true">S</button>
+              <button class="sz"        data-size="M"  onclick="setSize(this)" aria-pressed="false">M</button>
+              <button class="sz"        data-size="L"  onclick="setSize(this)" aria-pressed="false">L</button>
+              <button class="sz"        data-size="XL" onclick="setSize(this)" aria-pressed="false">XL</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- ══════════ DERECHA: Formulario ══════════ -->
+        <div class="flex flex-col gap-6">
+
+          <!-- Textarea diseño -->
+          <div>
+            <label for="design-desc" class="f-display font-black text-[0.58rem] tracking-[0.22em] text-gray-600 block mb-3">
+              DESCRIBE TU IDEA O PEGA EL LINK
+            </label>
+            <textarea id="design-desc" name="design-desc" class="txt" rows="5"
+              placeholder="Ej: 'Quiero una calavera con rosas y el texto NEVER FADE en letras góticas'&#10;&#10;También puedes pegar el enlace de tu imagen o referencia aquí."></textarea>
+            <p class="f-body text-[0.7rem] text-gray-600 mt-2.5 leading-relaxed">
+              💡 Puedes enviarnos la imagen directamente por WhatsApp después del pedido.
+            </p>
+          </div>
+
+          <!-- Cantidad -->
+          <div>
+            <p class="f-display font-black text-[0.58rem] tracking-[0.22em] text-gray-600 mb-3.5">CANTIDAD</p>
+            <div class="flex items-center gap-5">
+              <button class="qty-btn" onclick="changeQty(-1)" aria-label="Reducir cantidad">−</button>
+              <span id="qty-num" class="f-display font-black text-2xl w-8 text-center">1</span>
+              <button class="qty-btn" onclick="changeQty(1)"  aria-label="Aumentar cantidad">+</button>
+              <span class="f-body text-[0.7rem] text-gray-600 ml-1">
+                ¿Mayorista? <a href="#" onclick="sendWA(); return false;"
+                  style="color:var(--y);" class="hover:underline">Escríbenos</a>
+              </span>
+            </div>
+          </div>
+
+          <!-- Precio -->
+          <div class="rounded-2xl overflow-hidden" style="border:1.5px solid #181818;">
+            <div class="px-6 py-4 border-b border-[#181818] flex items-center justify-between">
+              <span class="f-body text-sm text-gray-500">Precio unitario</span>
+              <span class="f-body text-sm text-gray-300">$65.000 COP</span>
+            </div>
+            <div class="px-6 py-4 border-b border-[#181818] flex items-center justify-between">
+              <span class="f-body text-sm text-gray-500">Cantidad</span>
+              <span class="f-body text-sm text-gray-300" id="qty-label">× 1</span>
+            </div>
+            <div class="px-6 py-5 flex items-center justify-between bg-[#0c0c0c]">
+              <span class="f-display font-black text-xs tracking-[0.16em]" style="color:var(--y);">TOTAL</span>
+              <span class="price" id="total-price">$65.000</span>
+            </div>
+            <p class="f-body text-[0.65rem] text-gray-600 px-6 py-3 border-t border-[#141414]">
+              ✓ IVA incluido &nbsp;·&nbsp; ✓ Envío se calcula al confirmar pedido
+            </p>
+          </div>
+
+          <!-- BTN WHATSAPP -->
+          <button onclick="sendWA()"
+            class="btn-wa w-full flex items-center justify-center gap-3 py-4 px-6 rounded-xl text-[0.82rem] font-black"
+            aria-label="Pedir por WhatsApp">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+            </svg>
+            PEDIR POR WHATSAPP
+          </button>
+
+          <!-- BTN WOMPI -->
+          <button onclick="goWompi()"
+            class="btn-wompi w-full flex items-center justify-center gap-3 py-4 px-6 rounded-xl text-[0.82rem] font-black"
+            aria-label="Pagar con tarjeta o PSE vía Wompi">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M18 8h-1V6c0-2.76-2.24-5-5-5S7 3.24 7 6v2H6c-1.1 0-2 .9-2 2v10c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V10c0-1.1-.9-2-2-2zm-6 9c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2zm3.1-9H8.9V6c0-1.71 1.39-3.1 3.1-3.1 1.71 0 3.1 1.39 3.1 3.1v2z"/>
+            </svg>
+            PAGAR CON TARJETA / PSE
+            <span class="f-body font-normal text-[0.65rem] opacity-50 tracking-normal">(Wompi)</span>
+          </button>
+
+          <!-- Trust -->
+          <div class="flex items-center justify-center gap-6 pt-1">
+            <span class="f-body text-[0.68rem] text-gray-600">🔒 Pago seguro</span>
+            <span class="f-body text-[0.68rem] text-gray-600">📦 Envío express</span>
+            <span class="f-body text-[0.68rem] text-gray-600">✅ Garantía total</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- ================================================================
+       POR QUÉ STAMPUSH — sección de valores
+  ================================================================ -->
+  <section class="py-24 px-6 sm:px-10" aria-labelledby="h-why">
+    <div class="max-w-7xl mx-auto">
+
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-14 items-center">
+
+        <!-- Copy -->
+        <div>
+          <p class="label-y mb-3">POR QUÉ NOSOTROS</p>
+          <h2 id="h-why" class="f-display font-black leading-none mb-6"
+              style="font-size:clamp(2.2rem, 5.5vw, 3.8rem);">
+            No somos<br/>cualquier<br/><span class="stroke-w">tienda.</span>
+          </h2>
+          <span class="rule-y mb-8 block" style="max-width:340px;"></span>
+          <p class="f-body text-gray-400 text-sm leading-relaxed max-w-sm">
+            Somos un equipo de creativos que odian la ropa genérica. Cada pedido lo tratamos como si fuera para nosotros mismos. Eso se nota.
+          </p>
+        </div>
+
+        <!-- Grid de features -->
+        <div class="grid grid-cols-2 gap-4">
+
+          <article class="feat rounded-2xl p-6 bg-[#0d0d0d]">
+            <div class="text-3xl mb-4">🎨</div>
+            <h3 class="f-display font-black text-sm tracking-wide mb-2">DISEÑO ÚNICO</h3>
+            <p class="f-body text-gray-600 text-xs leading-relaxed">Cada pieza es exclusiva. No repetimos diseños sin tu permiso.</p>
+          </article>
+
+          <article class="feat rounded-2xl p-6 bg-[#0d0d0d]">
+            <div class="text-3xl mb-4">⚡</div>
+            <h3 class="f-display font-black text-sm tracking-wide mb-2">SÚPER RÁPIDO</h3>
+            <p class="f-body text-gray-600 text-xs leading-relaxed">Producción y envío en 48 horas hábiles a todo el país.</p>
+          </article>
+
+          <article class="feat rounded-2xl p-6 bg-[#0d0d0d]">
+            <div class="text-3xl mb-4">💎</div>
+            <h3 class="f-display font-black text-sm tracking-wide mb-2">CALIDAD PRO</h3>
+            <p class="f-body text-gray-600 text-xs leading-relaxed">Telas premium 100% algodón. Colores que duran lavado tras lavado.</p>
+          </article>
+
+          <article class="feat rounded-2xl p-6 bg-[#0d0d0d]">
+            <div class="text-3xl mb-4">🛡️</div>
+            <h3 class="f-display font-black text-sm tracking-wide mb-2">SIN RIESGO</h3>
+            <p class="f-body text-gray-600 text-xs leading-relaxed">Garantía total. Si no queda perfecta, lo rehacemos o te devolvemos el dinero.</p>
+          </article>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================================================================
+       MARQUEE INFERIOR — texto outline gigante inverso
+  ================================================================ -->
+  <div class="overflow-hidden py-5" style="background:#080808; border-top:1px solid #111; border-bottom:1px solid #111;">
+    <div class="mq mq-rev">
+      <span class="f-display font-black text-[5rem] sm:text-[7rem] tracking-[0.3em] px-12 stroke-y opacity-10 whitespace-nowrap">STAMPUSH</span>
+      <span class="f-display font-black text-[5rem] sm:text-[7rem] tracking-[0.3em] px-12 stroke-y opacity-10 whitespace-nowrap">★</span>
+      <span class="f-display font-black text-[5rem] sm:text-[7rem] tracking-[0.3em] px-12 stroke-y opacity-10 whitespace-nowrap">ESTAMPA</span>
+      <span class="f-display font-black text-[5rem] sm:text-[7rem] tracking-[0.3em] px-12 stroke-y opacity-10 whitespace-nowrap">★</span>
+      <span class="f-display font-black text-[5rem] sm:text-[7rem] tracking-[0.3em] px-12 stroke-y opacity-10 whitespace-nowrap">IDENTIDAD</span>
+      <span class="f-display font-black text-[5rem] sm:text-[7rem] tracking-[0.3em] px-12 stroke-y opacity-10 whitespace-nowrap">★</span>
+      <span class="f-display font-black text-[5rem] sm:text-[7rem] tracking-[0.3em] px-12 stroke-y opacity-10 whitespace-nowrap">STAMPUSH</span>
+      <span class="f-display font-black text-[5rem] sm:text-[7rem] tracking-[0.3em] px-12 stroke-y opacity-10 whitespace-nowrap">★</span>
+      <span class="f-display font-black text-[5rem] sm:text-[7rem] tracking-[0.3em] px-12 stroke-y opacity-10 whitespace-nowrap">ESTAMPA</span>
+      <span class="f-display font-black text-[5rem] sm:text-[7rem] tracking-[0.3em] px-12 stroke-y opacity-10 whitespace-nowrap">★</span>
+      <span class="f-display font-black text-[5rem] sm:text-[7rem] tracking-[0.3em] px-12 stroke-y opacity-10 whitespace-nowrap">IDENTIDAD</span>
+      <span class="f-display font-black text-[5rem] sm:text-[7rem] tracking-[0.3em] px-12 stroke-y opacity-10 whitespace-nowrap">★</span>
+    </div>
+  </div>
+
+  <!-- ================================================================
+       FOOTER
+  ================================================================ -->
+  <footer class="py-14 px-6 sm:px-10" style="border-top:1px solid #0e0e0e;" role="contentinfo">
+    <div class="max-w-7xl mx-auto">
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-10 mb-12">
+
+        <!-- Brand -->
+        <div>
+          <p class="f-display font-black text-xl tracking-[0.3em] text-white mb-3">STAMPUSH</p>
+          <p class="f-body text-gray-600 text-sm leading-relaxed max-w-xs">
+            Camisetas personalizadas de alta calidad con envíos a toda Colombia.
+          </p>
+        </div>
+
+        <!-- Links -->
+        <nav aria-label="Footer navigation">
+          <p class="f-display font-black text-[0.6rem] tracking-[0.2em] text-gray-700 mb-4">NAVEGACIÓN</p>
+          <ul class="space-y-2.5">
+            <li><a href="#como-funciona" class="f-body text-sm text-gray-500 hover:text-[var(--y)] transition-colors">Cómo funciona</a></li>
+            <li><a href="#simulador"     class="f-body text-sm text-gray-500 hover:text-[var(--y)] transition-colors">Diseña tu camiseta</a></li>
+            <li><a href="#"              class="f-body text-sm text-gray-500 hover:text-[var(--y)] transition-colors">Términos y condiciones</a></li>
+            <li><a href="#"              class="f-body text-sm text-gray-500 hover:text-[var(--y)] transition-colors">Política de privacidad</a></li>
+          </ul>
+        </nav>
+
+        <!-- Contacto -->
+        <div>
+          <p class="f-display font-black text-[0.6rem] tracking-[0.2em] text-gray-700 mb-4">CONTÁCTANOS</p>
+          <ul class="space-y-2.5">
+            <li>
+              <a href="https://wa.me/573158887202" target="_blank" rel="noopener"
+                 class="f-body text-sm text-gray-500 hover:text-[var(--y)] transition-colors flex items-center gap-2">
+                <span>📱</span> WhatsApp
+              </a>
+            </li>
+            <li>
+              <a href="https://www.instagram.com/stampush" target="_blank" rel="noopener"
+                 class="f-body text-sm text-gray-500 hover:text-[var(--y)] transition-colors flex items-center gap-2">
+                <span>📸</span> @stampush
+              </a>
+            </li>
+            <li>
+              <a href="https://www.tiktok.com/@stampushh" target="_blank" rel="noopener"
+                 class="f-body text-sm text-gray-500 hover:text-[var(--y)] transition-colors flex items-center gap-2">
+                <span>🎵</span> @stampush
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Bottom row -->
+      <div class="flex flex-col sm:flex-row items-center justify-between gap-4 pt-8 border-t border-[#0e0e0e]">
+        <p class="f-body text-[0.68rem] text-gray-700">© 2025 Stampush — Colombia 🇨🇴 Todos los derechos reservados.</p>
+        <p class="f-body text-[0.68rem] text-gray-700">Hecho con ❤️ para los que se atreven a ser diferentes.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ================================================================
+       BOTÓN FLOTANTE WHATSAPP
+  ================================================================ -->
+  <button onclick="sendWA()" title="Pedir por WhatsApp"
+    aria-label="Abrir WhatsApp para hacer un pedido"
+    class="fab fixed bottom-6 right-6 z-50 w-14 h-14 rounded-full flex items-center justify-center pulse">
+    <svg width="26" height="26" viewBox="0 0 24 24" fill="white" aria-hidden="true">
+      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+    </svg>
+  </button>
+
+
+  <!-- ================================================================
+       JAVASCRIPT — Vanilla JS limpio y modular
+  ================================================================ -->
+  <script>
+    /* ────────────────────────────────────────────────────────────
+       CONFIGURACIÓN
+       ⚠️ Reemplaza WHATSAPP y WOMPI_URL antes de publicar
+    ──────────────────────────────────────────────────────────── */
+    const CFG = {
+      PRICE:       65000,
+      WHATSAPP:    '573158887202',
+      WOMPI_URL:   'https://checkout.wompi.co/l/tu-link-aqui', // 👈 link real aquí
+    };
+
+    /* Estado reactivo del pedido */
+    const order = { color: 'negro', size: 'S', qty: 1 };
+
+    /* Mapas de etiquetas y emojis */
+    const LABEL = { negro: 'Negro', blanco: 'Blanco', amarillo: 'Amarillo' };
+    const EMOJI = { negro: '⚫',    blanco: '⚪',     amarillo: '🟡'        };
+
+    /* ────────────────────────────────────────────────────────────
+       setColor(btn)
+       Actualiza el fill del SVG y el estado global del pedido.
+    ──────────────────────────────────────────────────────────── */
+    function setColor(btn) {
+      document.querySelectorAll('.cc').forEach(el => {
+        el.classList.remove('active');
+        el.setAttribute('aria-pressed', 'false');
+      });
+      btn.classList.add('active');
+      btn.setAttribute('aria-pressed', 'true');
+
+      order.color = btn.dataset.color;
+
+      // Actualizar SVG
+      document.getElementById('tshirt-body').setAttribute('fill', btn.dataset.body);
+      document.getElementById('tshirt-sl').setAttribute('fill',   btn.dataset.sleeve);
+      document.getElementById('tshirt-sr').setAttribute('fill',   btn.dataset.sleeve);
+      document.getElementById('tshirt-collar-fill').setAttribute('fill', btn.dataset.collar);
+
+      // Borde del contenedor según color elegido
+      const borders = { negro: '#2a2a2a', blanco: '#cccccc', amarillo: '#FFE600' };
+      document.getElementById('mockup-wrap').style.borderColor = borders[order.color];
+
+      document.getElementById('color-label').textContent = LABEL[order.color];
+      refreshBadge();
+    }
+
+    /* ────────────────────────────────────────────────────────────
+       setSize(btn)
+       Actualiza la talla seleccionada.
+    ──────────────────────────────────────────────────────────── */
+    function setSize(btn) {
+      document.querySelectorAll('.sz').forEach(el => {
+        el.classList.remove('active');
+        el.setAttribute('aria-pressed', 'false');
+      });
+      btn.classList.add('active');
+      btn.setAttribute('aria-pressed', 'true');
+      order.size = btn.dataset.size;
+      refreshBadge();
+    }
+
+    /* Actualiza el badge del mockup con color + talla */
+    function refreshBadge() {
+      document.getElementById('mockup-badge').textContent =
+        `${LABEL[order.color]} — ${order.size}`;
+    }
+
+    /* ────────────────────────────────────────────────────────────
+       changeQty(delta)
+       Incrementa / decrementa la cantidad y recalcula el total.
+    ──────────────────────────────────────────────────────────── */
+    function changeQty(delta) {
+      order.qty = Math.max(1, Math.min(99, order.qty + delta));
+      document.getElementById('qty-num').textContent   = order.qty;
+      document.getElementById('qty-label').textContent = `× ${order.qty}`;
+      document.getElementById('total-price').textContent =
+        '$' + (CFG.PRICE * order.qty).toLocaleString('es-CO');
+    }
+
+    /* ────────────────────────────────────────────────────────────
+       sendWA()
+       Construye el mensaje de pedido con emojis y abre wa.me.
+    ──────────────────────────────────────────────────────────── */
+    function sendWA() {
+      const desc  = document.getElementById('design-desc').value.trim();
+      const total = (CFG.PRICE * order.qty).toLocaleString('es-CO');
+
+      let msg  = `🛍️ *NUEVO PEDIDO — STAMPUSH*\n\n`;
+      msg += `${EMOJI[order.color]} *Color:* ${LABEL[order.color]}\n`;
+      msg += `📐 *Talla:* ${order.size}\n`;
+      msg += `📦 *Cantidad:* ${order.qty} unidad${order.qty > 1 ? 'es' : ''}\n`;
+      msg += `💰 *Total:* $${total} COP\n\n`;
+      msg += desc
+        ? `🎨 *Mi diseño:*\n${desc}\n\n`
+        : `🎨 *Mi diseño:* _(te envío la imagen por aquí)_\n\n`;
+      msg += `⚡ Quiero confirmar mi pedido. ¡Gracias!`;
+
+      window.open(
+        `https://wa.me/${CFG.WHATSAPP}?text=${encodeURIComponent(msg)}`,
+        '_blank', 'noopener'
+      );
+    }
+
+    /* ────────────────────────────────────────────────────────────
+       goWompi()
+       Redirige al enlace de pago Wompi.
+    ──────────────────────────────────────────────────────────── */
+    function goWompi() {
+      window.open(CFG.WOMPI_URL, '_blank', 'noopener');
+    }
+
+    /* ────────────────────────────────────────────────────────────
+       filterCatalog(tab, category)
+       Filtra las tarjetas de producto por categoría con animación.
+    ──────────────────────────────────────────────────────────── */
+    function filterCatalog(tab, category) {
+      // Actualizar tabs activos
+      document.querySelectorAll('.filter-tab').forEach(t => t.classList.remove('active'));
+      tab.classList.add('active');
+
+      // Mostrar/ocultar cards según la categoría
+      document.querySelectorAll('.product-card').forEach(card => {
+        const match = (category === 'todos') || (card.dataset.cat === category);
+        if (match) {
+          card.classList.remove('hidden-item');
+        } else {
+          card.classList.add('hidden-item');
+        }
+      });
+    }
+
+    /* ────────────────────────────────────────────────────────────
+       buyProduct(name, color, price)
+       Genera mensaje de compra para un producto del catálogo
+       y abre WhatsApp con los datos pre-llenados.
+    ──────────────────────────────────────────────────────────── */
+    function buyProduct(name, color, price) {
+      let msg  = `🛍️ *PEDIDO — STAMPUSH*\n\n`;
+      msg += `👕 *Producto:* ${name}\n`;
+      msg += `🎨 *Color:* ${color}\n`;
+      msg += `💰 *Precio:* $${price} COP\n\n`;
+      msg += `¡Quiero esta camiseta! ¿Cómo la pido? ⚡`;
+
+      window.open(
+        `https://wa.me/${CFG.WHATSAPP}?text=${encodeURIComponent(msg)}`,
+        '_blank', 'noopener'
+      );
+    }
+
+    /* ────────────────────────────────────────────────────────────
+       INIT — al cargar el DOM
+    ──────────────────────────────────────────────────────────── */
+    document.addEventListener('DOMContentLoaded', () => {
+      // Fade-in de entrada
+      requestAnimationFrame(() => document.body.classList.add('loaded'));
+
+      // Inicializar badge
+      refreshBadge();
+
+      // Smooth scroll para anclas internas
+      document.querySelectorAll('a[href^="#"]').forEach(a => {
+        a.addEventListener('click', e => {
+          const id = a.getAttribute('href');
+          if (id.length < 2) return;
+          const el = document.querySelector(id);
+          if (el) { e.preventDefault(); el.scrollIntoView({ behavior: 'smooth', block: 'start' }); }
+        });
+      });
+    });
+  </script>
+</body>
+</html>
